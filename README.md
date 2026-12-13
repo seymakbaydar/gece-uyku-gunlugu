@@ -8,8 +8,8 @@ Uyku günlüğü. Yatarken bir dokunuş, kalkarken bir dokunuş; Gece süreyi he
 | --- | --- |
 | ![Defter](docs/02-defter.png) | ![Özet](docs/03-ozet.png) |
 
-**Canlı demo:** `[BAĞLANTI-EKLENECEK]` (Netlify / Vercel)
-**Depo:** `[BAĞLANTI-EKLENECEK]` (GitHub, public)
+**Canlı demo:** [https://gece-uyku-gunlugu.netlify.app/](https://gece-uyku-gunlugu.netlify.app/) (Netlify / Vercel)
+**Depo:** [https://github.com/seymakbaydar/gece-uyku-gunlugu](https://github.com/seymakbaydar/gece-uyku-gunlugu) (GitHub, public)
 
 ## Özellikler
 
